@@ -35,7 +35,6 @@ Tenho conhecimentos em desenvolvimento Full Stack, banco de dados e integração
   <img alt="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
   <img alt="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"/>
 </div>
-\<br/> \<br/>
 
 ---
 
