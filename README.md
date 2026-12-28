@@ -4,6 +4,8 @@ Me chamo Davi, tenho 18 anos e sou natural de São José dos Campos. Possuo um c
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xz.assis/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davifabr%C3%ADcio/)
+
 ---
 
 ### 🤖 Linguagens e Tecnologias
