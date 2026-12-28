@@ -1,6 +1,6 @@
 # 🧑‍💻 Davi de Assis 
 **`Desenvolvedor de Sistemas`**  
-Me chamo Davi, tenho 17 anos e sou natural de São José dos Campos. Estou no ensino médio no SESI, com o curso técnico em Desenvolvimento de Sistemas. 
+Me chamo Davi, tenho 18 anos e sou natural de São José dos Campos. Possuo um curso técnico em Desenvolvimento de Sistemas do SENAI. 
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/xz.assis/)
 
